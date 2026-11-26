@@ -21,7 +21,7 @@ const PrivacyPolicyContainer = () => {
           eckoWALLET Privacy Policy
         </Label>
         <Label fontSize={22} fontFamily="medium">
-          Last Updated: January 21, 2025
+          Last Updated: November 26, 2026
         </Label>
         <Label fontSize={20} fontFamily="medium">
           This Privacy Policy is entered into by and between you and InFlux Technologies Limited, a company incorporated in the United Kingdom
@@ -56,7 +56,19 @@ const PrivacyPolicyContainer = () => {
         <Label fontSize={20} fontFamily="medium">
           As necessary, we may share the data we collect with our service providers and vendors to provide, deliver, and improve the Services. We may
           also share data to comply with our legal obligations, to protect against fraudulent or illegal activity, or in the event of a business
-          transaction. We do not share data with third parties for marketing purposes.
+          transaction. Apart from the optional cashback feature described below, we do not share data with third parties for marketing purposes.
+        </Label>
+
+        <Label fontSize={32} fontFamily="medium">
+          Cashback Rewards (Bring)
+        </Label>
+        <Label fontSize={20} fontFamily="medium">
+          The eckoWALLET browser extension offers optional cashback rewards through our partner Bring Web3 Ltd. ("Bring"). The extension keeps a
+          list of participating stores on your device and checks the sites you visit against it locally. When you visit a participating store, or a
+          page that links to one, the link of the page you are on is sent to Bring to show the available offer. Your public wallet address and a
+          random identifier created by the extension are also included in the extension's requests to Bring. Participating stores pay a commission
+          through their affiliate programs, and part of it is returned to you as cashback. You can dismiss or pause offers from the offer popup.
+          Bring processes this data under its own privacy policy, available at https://bring.network/privacypolicy.
         </Label>
 
         <Label fontSize={32} fontFamily="medium">
